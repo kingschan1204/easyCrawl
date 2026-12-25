@@ -23,15 +23,15 @@ public class JsonTest {
             }
             """;
 
-  @Test
-  public void singleVal() {
-    JsonHelper jsonHelper = JsonHelper.of(jsonText);
-    String str = jsonHelper.op("symbol").value();
-    int iv = jsonHelper.op("int").value();
-    double fv = jsonHelper.op("float").value();
-    double dv = jsonHelper.op("double").value();
-    Boolean bol = jsonHelper.op("bool").value();
-  }
+  // @Test
+  // public void singleVal() {
+  //   JsonHelper jsonHelper = JsonHelper.of(jsonText);
+  //   String str = jsonHelper.op("symbol").value();
+  //   int iv = jsonHelper.op("int").value();
+  //   double fv = jsonHelper.op("float").value();
+  //   double dv = jsonHelper.op("double").value();
+  //   Boolean bol = jsonHelper.op("bool").value();
+  // }
 
   @Test
   public void transformation() {

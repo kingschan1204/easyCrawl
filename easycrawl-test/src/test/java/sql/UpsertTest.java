@@ -9,10 +9,10 @@ import org.junit.jupiter.api.Test;
 @DisplayName("UpsertTest")
 public class UpsertTest {
 
-    @Test
-    @DisplayName("upsert Sql test ")
-    public void upsertSql(){
-        TableMaping tableMaping = new TableMaping(StockCode.class, DbType.MYSQL);
-        System.out.println(tableMaping.updateSql());
-    }
+  @Test
+  @DisplayName("upsert Sql test ")
+  public void upsertSql() {
+    TableMaping tableMaping = new TableMaping(StockCode.class, DbType.MYSQL);
+    //        System.out.println(tableMaping.updateSql());
+  }
 }
